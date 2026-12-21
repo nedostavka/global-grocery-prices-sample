@@ -1,0 +1,37 @@
+{
+  "title": "Global Supermarket Barcode Prices (2025-2026)",
+  "id": "nedostavka/global-supermarket-barcode-prices",
+  "subtitle": "Real shelf prices for 100 identical EAN/UPC grocery products across 87 countries",
+  "description": "Monthly median supermarket prices for 100 globally distributed EAN/UPC grocery barcodes across 87 countries (2025-01 to 2026-12), sourced from NedosTavka (https://nedostavka.net). Unlike crowdsourced cost-of-living surveys, every row is aligned by exact retail barcode from live supermarket catalogs.\n\nNeed full live coverage (9.4M+ barcodes across 94 countries, store-level prices, nutrition facts, and 1,331-category taxonomy)? Use the NedosTavka REST API ($1 free welcome credit, no subscription) or Remote MCP server at https://nedostavka.net/en/dev/api/overview.",
+  "isPrivate": false,
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "keywords": [
+    "economics",
+    "business",
+    "food",
+    "retail and shopping",
+    "international"
+  ],
+  "resources": [
+    {
+      "path": "products.csv",
+      "description": "100 globally tracked EAN/UPC grocery products with categories and live NedosTavka URLs."
+    },
+    {
+      "path": "countries.csv",
+      "description": "87 covered countries with ISO currency codes, snapshot USD FX rates, and NedosTavka Compare/Inflation URLs."
+    },
+    {
+      "path": "latest_prices.csv",
+      "description": "Latest 2026 monthly median price per (barcode, country) pair (5421 observations)."
+    },
+    {
+      "path": "monthly_prices.csv",
+      "description": "Full monthly median time series from 2025-01 to 2026-12 (99230 observations)."
+    }
+  ]
+}

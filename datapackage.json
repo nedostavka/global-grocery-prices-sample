@@ -1,0 +1,188 @@
+{
+  "name": "nedostavka-global-grocery-prices-sample",
+  "title": "Global Supermarket Barcode Prices Sample Dataset (NedosTavka)",
+  "description": "Monthly median supermarket prices for 100 globally distributed EAN/UPC grocery barcodes across 87 countries (2025-01 to 2026-12), curated from NedosTavka's 94-country retail catalog.",
+  "version": "2026-12-21",
+  "homepage": "https://nedostavka.net",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0 International"
+    }
+  ],
+  "sources": [
+    {
+      "title": "NedosTavka Global Grocery Price Platform",
+      "path": "https://nedostavka.net"
+    },
+    {
+      "title": "NedosTavka Paid REST API & Remote MCP Server",
+      "path": "https://nedostavka.net/en/dev/api/overview"
+    }
+  ],
+  "keywords": [
+    "grocery",
+    "supermarket",
+    "prices",
+    "inflation",
+    "barcodes",
+    "ean",
+    "retail",
+    "economics",
+    "cost-of-living"
+  ],
+  "resources": [
+    {
+      "name": "products",
+      "path": "products.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "barcode",
+            "type": "string"
+          },
+          {
+            "name": "product_name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "countries_with_prices",
+            "type": "integer"
+          },
+          {
+            "name": "median_price_usd",
+            "type": "number"
+          },
+          {
+            "name": "product_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "countries",
+      "path": "countries.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "country_name",
+            "type": "string"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "fx_per_usd",
+            "type": "number"
+          },
+          {
+            "name": "compare_url",
+            "type": "string",
+            "format": "uri"
+          },
+          {
+            "name": "inflation_url",
+            "type": "string",
+            "format": "uri"
+          }
+        ]
+      }
+    },
+    {
+      "name": "latest_prices",
+      "path": "latest_prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "barcode",
+            "type": "string"
+          },
+          {
+            "name": "product_name",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "country_name",
+            "type": "string"
+          },
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "price_local",
+            "type": "number"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "price_usd",
+            "type": "number"
+          }
+        ]
+      }
+    },
+    {
+      "name": "monthly_prices",
+      "path": "monthly_prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "schema": {
+        "fields": [
+          {
+            "name": "barcode",
+            "type": "string"
+          },
+          {
+            "name": "country_code",
+            "type": "string"
+          },
+          {
+            "name": "month",
+            "type": "string"
+          },
+          {
+            "name": "price_local",
+            "type": "number"
+          },
+          {
+            "name": "currency",
+            "type": "string"
+          },
+          {
+            "name": "price_usd",
+            "type": "number"
+          }
+        ]
+      }
+    }
+  ]
+}

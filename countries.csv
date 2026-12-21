@@ -1,0 +1,88 @@
+country_code,country_name,currency,fx_per_usd,compare_url,inflation_url
+AE,United Arab Emirates,AED,3.6725,https://compare.nedostavka.net/en/country/ae,https://nedostavka.net/en/inflation/countries/ae
+AM,Armenia,AMD,358.4126,https://compare.nedostavka.net/en/country/am,https://nedostavka.net/en/inflation/countries/am
+AR,Argentina,ARS,1622.943,https://compare.nedostavka.net/en/country/ar,https://nedostavka.net/en/inflation/countries/ar
+AT,Austria,EUR,0.9356,https://compare.nedostavka.net/en/country/at,https://nedostavka.net/en/inflation/countries/at
+AU,Australia,AUD,1.5482,https://compare.nedostavka.net/en/country/au,https://nedostavka.net/en/inflation/countries/au
+AZ,Azerbaijan,AZN,1.6992,https://compare.nedostavka.net/en/country/az,https://nedostavka.net/en/inflation/countries/az
+BA,Bosnia and Herzegovina,BAM,1.8299,https://compare.nedostavka.net/en/country/ba,https://nedostavka.net/en/inflation/countries/ba
+BD,Bangladesh,BDT,124.6088,https://compare.nedostavka.net/en/country/bd,https://nedostavka.net/en/inflation/countries/bd
+BE,Belgium,EUR,0.9356,https://compare.nedostavka.net/en/country/be,https://nedostavka.net/en/inflation/countries/be
+BG,Bulgaria,EUR,0.9356,https://compare.nedostavka.net/en/country/bg,https://nedostavka.net/en/inflation/countries/bg
+BH,Bahrain,BHD,0.376,https://compare.nedostavka.net/en/country/bh,https://nedostavka.net/en/inflation/countries/bh
+BO,Bolivia,BOB,11.8002,https://compare.nedostavka.net/en/country/bo,https://nedostavka.net/en/inflation/countries/bo
+BY,Belarus,BYN,3.0261,https://compare.nedostavka.net/en/country/by,https://nedostavka.net/en/inflation/countries/by
+CA,Canada,CAD,1.4425,https://compare.nedostavka.net/en/country/ca,https://nedostavka.net/en/inflation/countries/ca
+CI,Ivory Coast,XOF,613.7102,https://compare.nedostavka.net/en/country/ci,https://nedostavka.net/en/inflation/countries/ci
+CL,Chile,CLP,1013.398,https://compare.nedostavka.net/en/country/cl,https://nedostavka.net/en/inflation/countries/cl
+CR,Costa Rica,CRC,441.6998,https://compare.nedostavka.net/en/country/cr,https://nedostavka.net/en/inflation/countries/cr
+CY,Cyprus,EUR,0.9356,https://compare.nedostavka.net/en/country/cy,https://nedostavka.net/en/inflation/countries/cy
+CZ,Czechia,CZK,22.9337,https://compare.nedostavka.net/en/country/cz,https://nedostavka.net/en/inflation/countries/cz
+DE,Germany,EUR,0.9356,https://compare.nedostavka.net/en/country/de,https://nedostavka.net/en/inflation/countries/de
+DK,Denmark,DKK,6.9854,https://compare.nedostavka.net/en/country/dk,https://nedostavka.net/en/inflation/countries/dk
+DO,Dominican Republic,DOP,61.5808,https://compare.nedostavka.net/en/country/do,https://nedostavka.net/en/inflation/countries/do
+EC,Ecuador,USD,1,https://compare.nedostavka.net/en/country/ec,https://nedostavka.net/en/inflation/countries/ec
+EE,Estonia,EUR,0.9356,https://compare.nedostavka.net/en/country/ee,https://nedostavka.net/en/inflation/countries/ee
+EG,Egypt,EGP,54.146,https://compare.nedostavka.net/en/country/eg,https://nedostavka.net/en/inflation/countries/eg
+ES,Spain,EUR,0.9356,https://compare.nedostavka.net/en/country/es,https://nedostavka.net/en/inflation/countries/es
+FI,Finland,EUR,0.9356,https://compare.nedostavka.net/en/country/fi,https://nedostavka.net/en/inflation/countries/fi
+FR,France,EUR,0.9356,https://compare.nedostavka.net/en/country/fr,https://nedostavka.net/en/inflation/countries/fr
+GB,United Kingdom,GBP,0.7827,https://compare.nedostavka.net/en/country/gb,https://nedostavka.net/en/inflation/countries/gb
+GE,Georgia,GEL,2.5868,https://compare.nedostavka.net/en/country/ge,https://nedostavka.net/en/inflation/countries/ge
+GR,Greece,EUR,0.9356,https://compare.nedostavka.net/en/country/gr,https://nedostavka.net/en/inflation/countries/gr
+GT,Guatemala,GTQ,7.6448,https://compare.nedostavka.net/en/country/gt,https://nedostavka.net/en/inflation/countries/gt
+HK,Hong Kong,HKD,7.835,https://compare.nedostavka.net/en/country/hk,https://nedostavka.net/en/inflation/countries/hk
+HN,Honduras,HNL,26.837,https://compare.nedostavka.net/en/country/hn,https://nedostavka.net/en/inflation/countries/hn
+HR,Croatia,EUR,0.9356,https://compare.nedostavka.net/en/country/hr,https://nedostavka.net/en/inflation/countries/hr
+HU,Hungary,HUF,342.4076,https://compare.nedostavka.net/en/country/hu,https://nedostavka.net/en/inflation/countries/hu
+IE,Ireland,EUR,0.9356,https://compare.nedostavka.net/en/country/ie,https://nedostavka.net/en/inflation/countries/ie
+IL,Israel,ILS,3.3225,https://compare.nedostavka.net/en/country/il,https://nedostavka.net/en/inflation/countries/il
+IS,Iceland,ISK,127.2968,https://compare.nedostavka.net/en/country/is,https://nedostavka.net/en/inflation/countries/is
+IT,Italy,EUR,0.9356,https://compare.nedostavka.net/en/country/it,https://nedostavka.net/en/inflation/countries/it
+JO,Jordan,JOD,0.709,https://compare.nedostavka.net/en/country/jo,https://nedostavka.net/en/inflation/countries/jo
+JP,Japan,JPY,161.7122,https://compare.nedostavka.net/en/country/jp,https://nedostavka.net/en/inflation/countries/jp
+KE,Kenya,KES,130.3513,https://compare.nedostavka.net/en/country/ke,https://nedostavka.net/en/inflation/countries/ke
+KG,Kyrgyzstan,KGS,87.4738,https://compare.nedostavka.net/en/country/kg,https://nedostavka.net/en/inflation/countries/kg
+KH,Cambodia,USD,1,https://compare.nedostavka.net/en/country/kh,https://nedostavka.net/en/inflation/countries/kh
+KW,Kuwait,KWD,0.3123,https://compare.nedostavka.net/en/country/kw,https://nedostavka.net/en/inflation/countries/kw
+KZ,Kazakhstan,KZT,463.6587,https://compare.nedostavka.net/en/country/kz,https://nedostavka.net/en/inflation/countries/kz
+LA,Laos,LAK,22431.1151,https://compare.nedostavka.net/en/country/la,https://nedostavka.net/en/inflation/countries/la
+LT,Lithuania,EUR,0.9356,https://compare.nedostavka.net/en/country/lt,https://nedostavka.net/en/inflation/countries/lt
+LU,Luxembourg,EUR,0.9356,https://compare.nedostavka.net/en/country/lu,https://nedostavka.net/en/inflation/countries/lu
+LV,Latvia,EUR,0.9356,https://compare.nedostavka.net/en/country/lv,https://nedostavka.net/en/inflation/countries/lv
+MA,Morocco,MAD,10.3319,https://compare.nedostavka.net/en/country/ma,https://nedostavka.net/en/inflation/countries/ma
+MD,Moldova,MDL,18.668,https://compare.nedostavka.net/en/country/md,https://nedostavka.net/en/inflation/countries/md
+ME,Montenegro,EUR,0.9356,https://compare.nedostavka.net/en/country/me,https://nedostavka.net/en/inflation/countries/me
+MT,Malta,EUR,0.9356,https://compare.nedostavka.net/en/country/mt,https://nedostavka.net/en/inflation/countries/mt
+MX,Mexico,MXN,20.077,https://compare.nedostavka.net/en/country/mx,https://nedostavka.net/en/inflation/countries/mx
+MY,Malaysia,MYR,4.1856,https://compare.nedostavka.net/en/country/my,https://nedostavka.net/en/inflation/countries/my
+NG,Nigeria,NGN,1390.5234,https://compare.nedostavka.net/en/country/ng,https://nedostavka.net/en/inflation/countries/ng
+NI,Nicaragua,NIO,36.7562,https://compare.nedostavka.net/en/country/ni,https://nedostavka.net/en/inflation/countries/ni
+NL,Netherlands,EUR,0.9356,https://compare.nedostavka.net/en/country/nl,https://nedostavka.net/en/inflation/countries/nl
+NO,Norway,NOK,9.9928,https://compare.nedostavka.net/en/country/no,https://nedostavka.net/en/inflation/countries/no
+NZ,New Zealand,NZD,1.8676,https://compare.nedostavka.net/en/country/nz,https://nedostavka.net/en/inflation/countries/nz
+OM,Oman,OMR,0.3845,https://compare.nedostavka.net/en/country/om,https://nedostavka.net/en/inflation/countries/om
+PA,Panama,USD,1,https://compare.nedostavka.net/en/country/pa,https://nedostavka.net/en/inflation/countries/pa
+PE,Peru,PEN,3.4731,https://compare.nedostavka.net/en/country/pe,https://nedostavka.net/en/inflation/countries/pe
+PH,Philippines,PHP,64.1891,https://compare.nedostavka.net/en/country/ph,https://nedostavka.net/en/inflation/countries/ph
+PK,Pakistan,PKR,276.6764,https://compare.nedostavka.net/en/country/pk,https://nedostavka.net/en/inflation/countries/pk
+PL,Poland,PLN,4.1507,https://compare.nedostavka.net/en/country/pl,https://nedostavka.net/en/inflation/countries/pl
+PT,Portugal,EUR,0.9356,https://compare.nedostavka.net/en/country/pt,https://nedostavka.net/en/inflation/countries/pt
+PY,Paraguay,PYG,6237.1399,https://compare.nedostavka.net/en/country/py,https://nedostavka.net/en/inflation/countries/py
+QA,Qatar,QAR,3.64,https://compare.nedostavka.net/en/country/qa,https://nedostavka.net/en/inflation/countries/qa
+RO,Romania,RON,4.9965,https://compare.nedostavka.net/en/country/ro,https://nedostavka.net/en/inflation/countries/ro
+RS,Serbia,RSD,110.0253,https://compare.nedostavka.net/en/country/rs,https://nedostavka.net/en/inflation/countries/rs
+RU,Russia,RUB,83.2245,https://compare.nedostavka.net/en/country/ru,https://nedostavka.net/en/inflation/countries/ru
+SE,Sweden,SEK,10.5412,https://compare.nedostavka.net/en/country/se,https://nedostavka.net/en/inflation/countries/se
+SG,Singapore,SGD,1.3022,https://compare.nedostavka.net/en/country/sg,https://nedostavka.net/en/inflation/countries/sg
+SI,Slovenia,EUR,0.9356,https://compare.nedostavka.net/en/country/si,https://nedostavka.net/en/inflation/countries/si
+SK,Slovakia,EUR,0.9356,https://compare.nedostavka.net/en/country/sk,https://nedostavka.net/en/inflation/countries/sk
+SV,El Salvador,USD,1,https://compare.nedostavka.net/en/country/sv,https://nedostavka.net/en/inflation/countries/sv
+TN,Tunisia,TND,3.1129,https://compare.nedostavka.net/en/country/tn,https://nedostavka.net/en/inflation/countries/tn
+TW,Taiwan,TWD,33.1237,https://compare.nedostavka.net/en/country/tw,https://nedostavka.net/en/inflation/countries/tw
+UA,Ukraine,UAH,45.2349,https://compare.nedostavka.net/en/country/ua,https://nedostavka.net/en/inflation/countries/ua
+UG,Uganda,UGX,4104.4122,https://compare.nedostavka.net/en/country/ug,https://nedostavka.net/en/inflation/countries/ug
+US,United States,USD,1,https://compare.nedostavka.net/en/country/us,https://nedostavka.net/en/inflation/countries/us
+UY,Uruguay,UYU,41.6894,https://compare.nedostavka.net/en/country/uy,https://nedostavka.net/en/inflation/countries/uy
+VE,Venezuela,USD,1,https://compare.nedostavka.net/en/country/ve,https://nedostavka.net/en/inflation/countries/ve
+ZA,South Africa,ZAR,17.7468,https://compare.nedostavka.net/en/country/za,https://nedostavka.net/en/inflation/countries/za
