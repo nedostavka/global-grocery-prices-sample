@@ -34,7 +34,14 @@ Real, **barcode-matched supermarket shelf prices** for **100 globally distribute
 
 Unlike crowdsourced cost-of-living sites, every observation is parsed directly from live retail catalogs and matched by exact **EAN / UPC / GTIN barcode**, enabling apples-to-apples international price comparisons, purchasing-power studies, and grocery inflation analysis.
 
+> **Interactive Data Study & Downloadable Charts (New — Dec 2026)**: Read [**The 2026 Global Barcode Index: Real Supermarket Prices Across 83 Countries**](https://nedostavka.net/en/blog/global-barcode-index-2026) — featuring an interactive 83-country explorer, 6 single-barcode spotlights, 7 cross-border shopping arbitrage comparisons (`Israel +59.9% vs. Greece`, `Germany +36.6% vs. Poland`, `Austria -1.9% vs. Hungary`), and high-resolution CC-BY-4.0 charts.
+
+![Europe's Supermarket Price Divide (2026) — NedosTavka](charts/01-europe-supermarket-index-2026.png)
+
+![The Barilla Spaghetti Index (2026) — NedosTavka](charts/04-barilla-spaghetti-index.png)
+
 > **Looking for the full live catalog?** This open sample represents ~0.001% of NedosTavka's live dataset (**9.4M+ barcodes across 94 countries**, store-level prices, nutrition facts per 100g/100ml, and a 1,331-category multilingual taxonomy).
+> - **Data Study & Blog**: [The 2026 Global Barcode Index](https://nedostavka.net/en/blog/global-barcode-index-2026)
 > - **Interactive tools**: [Compare countries](https://compare.nedostavka.net/en) · [Search barcodes](https://prices.nedostavka.net/en) · [My Inflation](https://nedostavka.net/en/inflation) · [Country Inflation Indexes](https://nedostavka.net/en/inflation/countries)
 > - **Paid REST API** (pay-per-call, **$1.00 free welcome credit**, no subscription): [nedostavka.net/en/dev/api/overview](https://nedostavka.net/en/dev/api/overview) · [OpenAPI JSON](https://api.nedostavka.net/v2/developer/openapi.json)
 > - **Remote MCP Server** (ChatGPT, Claude, Gemini, Cursor, Claude Code, Codex, Gemini CLI): `https://api.nedostavka.net/mcp` — [Setup guide](https://nedostavka.net/en/dev/api/mcp)
