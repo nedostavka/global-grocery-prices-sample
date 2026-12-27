@@ -1,8 +1,8 @@
 {
   "title": "Global Supermarket Barcode Prices (2025-2026)",
-  "id": "nedostavka/global-supermarket-barcode-prices",
-  "subtitle": "Real shelf prices for 100 identical EAN/UPC grocery products across 87 countries",
-  "description": "Monthly median supermarket prices for 100 globally distributed EAN/UPC grocery barcodes across 87 countries (2025-01 to 2026-12), sourced from NedosTavka (https://nedostavka.net). Unlike crowdsourced cost-of-living surveys, every row is aligned by exact retail barcode from live supermarket catalogs.\n\nNeed full live coverage (9.4M+ barcodes across 94 countries, store-level prices, nutrition facts, and 1,331-category taxonomy)? Use the NedosTavka REST API ($1 free welcome credit, no subscription) or Remote MCP server at https://nedostavka.net/en/dev/api/overview.",
+  "id": "nedostavka/global-supermarket-barcode-prices-2025-2026",
+  "subtitle": "Real shelf prices for 100 identical EAN/UPC grocery products across 97 countries",
+  "description": "Monthly median supermarket shelf prices for 100 globally distributed EAN/UPC grocery barcodes across 97 countries (2025-01 to 2026-12; 5,908 latest 2026 prices and 106,941 monthly observations), sourced from NedosTavka (https://nedostavka.net). Unlike crowdsourced cost-of-living surveys, every row is aligned by exact retail barcode from live supermarket catalogs.\n\nExplore the interactive 92-country study (with estimated checkout vs. posted shelf sales-tax toggle for US & Canada) and downloadable CC-BY-4.0 charts at https://nedostavka.net/en/blog/global-barcode-index-2026.\n\nCSV prices reflect observed retail shelf tags (VAT-inclusive across Europe and most markets; pre-tax in US, Canada, and Puerto Rico). Machine-readable category checkout sales-tax rules are published free at https://api.nedostavka.net/api/country/tax_rules (and opt-in via tax_mode=checkout_est).\n\nNeed full live coverage (9.5M+ barcodes across 97 countries, store-level prices, nutrition facts, and 1,331-category taxonomy)? Use the NedosTavka REST API ($1 free welcome credit, no subscription) or Remote MCP server at https://nedostavka.net/en/dev/api/overview.",
   "isPrivate": false,
   "licenses": [
     {
@@ -23,15 +23,15 @@
     },
     {
       "path": "countries.csv",
-      "description": "87 covered countries with ISO currency codes, snapshot USD FX rates, and NedosTavka Compare/Inflation URLs."
+      "description": "97 covered countries with ISO currency codes, snapshot USD FX rates, and NedosTavka Compare/Inflation URLs."
     },
     {
       "path": "latest_prices.csv",
-      "description": "Latest 2026 monthly median price per (barcode, country) pair (5421 observations)."
+      "description": "Latest 2026 monthly median price per (barcode, country) pair (5,908 observations)."
     },
     {
       "path": "monthly_prices.csv",
-      "description": "Full monthly median time series from 2025-01 to 2026-12 (99230 observations)."
+      "description": "Full monthly median time series from 2025-01 to 2026-12 (106,941 observations)."
     }
   ]
 }

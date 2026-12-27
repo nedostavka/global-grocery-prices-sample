@@ -1,8 +1,8 @@
 {
   "name": "nedostavka-global-grocery-prices-sample",
   "title": "Global Supermarket Barcode Prices Sample Dataset (NedosTavka)",
-  "description": "Monthly median supermarket prices for 100 globally distributed EAN/UPC grocery barcodes across 87 countries (2025-01 to 2026-12), curated from NedosTavka's 94-country retail catalog.",
-  "version": "2026-12-21",
+  "description": "Monthly median supermarket prices for 100 globally distributed EAN/UPC grocery barcodes across 97 countries (2025-01 to 2026-12), curated from NedosTavka's 97-country retail catalog.",
+  "version": "2026-12-27",
   "homepage": "https://nedostavka.net",
   "licenses": [
     {
